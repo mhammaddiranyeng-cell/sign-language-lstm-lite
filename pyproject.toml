@@ -1,0 +1,20 @@
+[project]
+name = "sign-language-lstm-lite"
+version = "0.1.0"
+description = "MediaPipe hand-landmark sequence classifier (LSTM) with synthetic data, streaming inference and edge export"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.2"]
+
+[project.optional-dependencies]
+capture = ["mediapipe", "opencv-python"]
+export = ["onnx", "onnxscript", "ai-edge-torch"]
+
+[project.scripts]
+signlstm = "signlstm.cli:main"
+
+[tool.setuptools]
+packages = ["signlstm"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

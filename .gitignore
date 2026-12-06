@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# generated artefacts
+artifacts/
+data/*.npz
+*.pt
+*.onnx
+*.tflite
+.DS_Store
